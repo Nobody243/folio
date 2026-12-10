@@ -10,6 +10,8 @@ This is the term project for a Big Data course. The architecture is intentionall
 pipeline-shaped (ingest → stream-process → serve) rather than the simpler
 "scrape on demand" version it started as.
 
+> **Student project.** FOLIO is not affiliated with, endorsed by or sponsored by any brand it lists. Product names, images and trademarks belong to their owners, and every listing links back to the merchant. What the live demo stores about signed-in users is described in [PRIVACY.md](PRIVACY.md).
+
 ---
 
 ## Architecture

@@ -825,7 +825,8 @@ function Footer() {
       <div className="footer-inner">
         <p className="footer-name">FOLIO<span className="logo-dot">.</span></p>
         <p className="footer-meta">
-          a clothing aggregator · fed by public catalogue endpoints · no personal data collected
+          a student project · fed by public catalogue endpoints · not affiliated with any listed brand ·{" "}
+          <a href="https://github.com/Nobody243/folio/blob/HEAD/PRIVACY.md" target="_blank" rel="noopener noreferrer">privacy</a>
         </p>
         <p className="footer-credit">© mmxxv · all listings link to their respective merchants</p>
       </div>
